@@ -1,5 +1,5 @@
 {
-  "US:AAPL": "NEUTRAL",
+  "US:AAPL": "SELL",
   "US:ABNB": "BUY",
   "US:ADBE": "BUY",
   "US:ADI": "BUY",
@@ -11,7 +11,7 @@
   "US:AMAT": "BUY",
   "US:AMD": "SELL",
   "US:AMGN": "BUY",
-  "US:AMZN": "NEUTRAL",
+  "US:AMZN": "SELL",
   "US:APP": "BUY",
   "US:ARM": "BUY",
   "US:ASML": "BUY",
@@ -64,7 +64,7 @@
   "US:MRVL": "BUY",
   "US:MSFT": "SELL",
   "US:MSTR": "BUY",
-  "US:MU": "NEUTRAL",
+  "US:MU": "SELL",
   "US:NBIS": "BUY",
   "US:NFLX": "NEUTRAL",
   "US:NVDA": "SELL",
@@ -81,7 +81,7 @@
   "US:PYPL": "NEUTRAL",
   "US:QCOM": "BUY",
   "US:REGN": "NEUTRAL",
-  "US:RKLB": "NEUTRAL",
+  "US:RKLB": "SELL",
   "US:ROP": "BUY",
   "US:ROST": "BUY",
   "US:SBUX": "BUY",
@@ -107,6 +107,6 @@
   "TH:ADVANC.BK": "SELL",
   "TH:SCB.BK": "BUY",
   "Crypto:BTC-USD": "SELL",
-  "Crypto:ETH-USD": "SELL",
+  "Crypto:ETH-USD": "NEUTRAL",
   "Crypto:SOL-USD": "SELL"
 }
