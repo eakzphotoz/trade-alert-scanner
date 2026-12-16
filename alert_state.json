@@ -106,7 +106,7 @@
   "TH:AOT.BK": "SELL",
   "TH:ADVANC.BK": "BUY",
   "TH:SCB.BK": "NEUTRAL",
-  "Crypto:BTC-USD": "NEUTRAL",
+  "Crypto:BTC-USD": "BUY",
   "Crypto:ETH-USD": "SELL",
-  "Crypto:SOL-USD": "NEUTRAL"
+  "Crypto:SOL-USD": "BUY"
 }
