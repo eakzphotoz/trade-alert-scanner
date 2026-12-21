@@ -101,12 +101,12 @@
   "US:WDC": "BUY",
   "US:WMT": "BUY",
   "US:XEL": "NEUTRAL",
-  "TH:PTT.BK": "SELL",
+  "TH:PTT.BK": "BUY",
   "TH:CPALL.BK": "NEUTRAL",
-  "TH:AOT.BK": "SELL",
-  "TH:ADVANC.BK": "SELL",
+  "TH:AOT.BK": "NEUTRAL",
+  "TH:ADVANC.BK": "BUY",
   "TH:SCB.BK": "NEUTRAL",
   "Crypto:BTC-USD": "SELL",
-  "Crypto:ETH-USD": "NEUTRAL",
+  "Crypto:ETH-USD": "SELL",
   "Crypto:SOL-USD": "SELL"
 }
